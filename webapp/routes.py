@@ -11,7 +11,7 @@ from flask import render_template, flash, send_from_directory
 from requests.exceptions import ConnectionError, Timeout
 
 from config import Config
-from webapp import app, forms, api_connected
+from webapp import app, forms
 
 
 _api_status_cache = {"connected": False, "last_check": 0}
