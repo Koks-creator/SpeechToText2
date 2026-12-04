@@ -1,10 +1,10 @@
 # Speech to Text v2
 
 ## Short description
-My another version of TTS, this time with web app and api, trained using <a href="https://www.tensorflow.org/datasets/catalog/librispeech" target="_blank">LibriSpeech</a>.
+My another version of STT, this time with web app and api, trained using <a href="https://www.tensorflow.org/datasets/catalog/librispeech" target="_blank">LibriSpeech</a>.
 
 It's made of 3 components:
- - **TTS module**
+ - **STT module**
  - **api**
  - **webapp**
 
@@ -136,7 +136,7 @@ CTC calculates the probability of different possible matches between the input s
 In sequential tasks like speech recognition, the length of the input (e.g., the number of audio frames) is variable, as is the length of the output (e.g., the number of words or characters in a transcription). CTCLoss is designed specifically to deal with this variability in length, allowing for different input to output matches and inserting blank symbols in the appropriate place
 
 ## About dataset
-Libri Speech is a popular dataset for TTS models, it contains 1000 hours of English speech with sampling rate of 16 kHz. In my project I used `train-clean-100` version which contains 28,539 of examples. 
+Libri Speech is a popular dataset for STT models, it contains 1000 hours of English speech with sampling rate of 16 kHz. In my project I used `train-clean-100` version which contains 28,539 of examples. 
 
 Source:
  - https://www.tensorflow.org/datasets/catalog/librispeech
@@ -188,8 +188,8 @@ The most important settings:
 - API_CHECK_INTERVAL: `int`
 
 
-## TTS module
-TTS module sits in `speech_to_text.py` file.
+## STT module
+STT module sits in `speech_to_text.py` file.
 
 #### Class parameters
 - model_folder: `Union[str, Path]`
